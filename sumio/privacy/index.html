@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="Sumio Privacy Policy: local-first natural-language notepad calculator. Your calculation sheets, folders, tags, and budgets stay privately on your device."
+    />
+    <title>Privacy Policy | Sumio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="#main-content" aria-label="Sumio Privacy Policy">
+          <span class="brand-mark" aria-hidden="true">=</span>
+          <span>Sumio</span>
+        </a>
+
+        <nav class="top-nav" aria-label="Page navigation">
+          <a href="#storage">On-Device Notes</a>
+          <a href="#network">Network &amp; Services</a>
+          <a href="#backup">Backup &amp; Deletion</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero shell" aria-labelledby="page-title">
+        <p class="eyebrow">SUMIO &middot; PRIVACY POLICY</p>
+        <h1 id="page-title">Your Calculation Notes,<br />Private on Your Device</h1>
+        <p class="hero-summary">
+          Sumio is a local-first natural-language notepad calculator. Your notes, budgets, folders,
+          tags, custom variables, and formatting preferences are stored privately inside your
+          device&rsquo;s sandbox &mdash; no sign-in required, no cloud sync of your notes, and no
+          third-party advertising SDKs.
+        </p>
+
+        <div class="meta-strip">
+          <span><strong>Effective Date:</strong> December 7, 2026</span>
+          <span><strong>Package:</strong> <code>com.sufu.sumio</code></span>
+          <span><strong>Developer:</strong> Sufu lnc.</span>
+        </div>
+      </section>
+
+      <section class="content shell" aria-label="Policy sections">
+        <article class="card" id="storage">
+          <h2>1. Local-First Storage of Your Notes</h2>
+          <p>
+            Every calculation sheet, folder, hashtag, trash item, paper style, and custom exchange
+            rate you create in Sumio is persisted locally on your Android device using Android
+            DataStore. Sumio does not require account registration and never uploads your note
+            text, numbers, or exported receipt cards to our servers.
+          </p>
+        </article>
+
+        <article class="card" id="network">
+          <h2>2. Limited Network Requests &amp; Third-Party Services</h2>
+          <ul>
+            <li>
+              <strong>Public Currency Exchange Rates (Optional):</strong> Unless you lock custom
+              exchange rates, Sumio periodically fetches anonymous public reference rates from the
+              open Frankfurter / European Central Bank API (<code>api.frankfurter.app</code>) to
+              keep multi-currency conversions up to date. No personal information or note content
+              is included in these requests.
+            </li>
+            <li>
+              <strong>Firebase Remote Config (Google):</strong> Sumio uses Firebase Remote Config
+              solely to fetch non-personal app configuration values (such as promotional launch
+              availability and seasonal theme windows). Firebase Installations uses an anonymous
+              app-instance identifier solely for configuration delivery; Sumio does not integrate
+              advertising IDs or cross-app ad tracking.
+            </li>
+            <li>
+              <strong>Google Play Billing &amp; In-App Review:</strong> Optional one-time Sumio Pro
+              unlocks and purchase restorations are processed directly by Google Play Store. Sumio
+              never receives or stores your payment card details.
+            </li>
+            <li>
+              <strong>Export &amp; Sharing (User-Initiated):</strong> When you explicitly choose to
+              save a calculation card image to your Gallery or share it, Sumio writes the PNG image
+              only via Android&rsquo;s MediaStore or standard Share Sheet.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card" id="backup">
+          <h2>3. User-Controlled Backup &amp; Instant Data Deletion</h2>
+          <p>
+            You can export or import all of your local notes and preferences as a JSON file at any
+            time through Android&rsquo;s system file picker (Storage Access Framework). Because
+            Sumio does not store your notes on remote servers, clearing app storage or uninstalling
+            Sumio immediately and permanently deletes all local notes and settings.
+          </p>
+        </article>
+
+        <article class="card" id="contact">
+          <h2>4. Contact Us</h2>
+          <p>
+            If you have any questions about this Privacy Policy or Sumio, contact us at:
+            <a href="mailto:littlejun56@gmail.com">littlejun56@gmail.com</a>
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        &copy; 2026 Sufu lnc. &middot; Sumio: Smart Note Calculator (<code>com.sufu.sumio</code>)
+      </div>
+    </footer>
+  </body>
+</html>
