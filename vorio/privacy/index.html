@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="Vorio Privacy Policy: offline read-later, bilingual reader, and on-device AI neural voice player. Your saved articles, PDF/EPUB books, highlights, and notes stay private on your device."
+    />
+    <title>Privacy Policy | Vorio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="#main-content" aria-label="Vorio Privacy Policy">
+          <span class="brand-mark" aria-hidden="true">V</span>
+          <span>Vorio</span>
+        </a>
+
+        <nav class="top-nav" aria-label="Page navigation">
+          <a href="#storage">Local Library</a>
+          <a href="#network">Network &amp; AI Voices</a>
+          <a href="#analytics">Analytics &amp; Billing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero shell" aria-labelledby="page-title">
+        <p class="eyebrow">VORIO &middot; PRIVACY POLICY</p>
+        <h1 id="page-title">Your Reading Library,<br />Private on Your Device</h1>
+        <p class="hero-summary">
+          Vorio is an offline-first read-later, bilingual reader, and on-device AI voice listening
+          app. Your saved webpages, local PDF/EPUB documents, RSS subscriptions, 5-color highlights,
+          and reading notes are stored privately inside your device&rsquo;s sandbox &mdash; no
+          account sign-in required, no Sufu content servers, and zero third-party advertising SDKs.
+        </p>
+
+        <div class="meta-strip">
+          <span><strong>Effective Date:</strong> December 12, 2026</span>
+          <span><strong>Package:</strong> <code>com.sufu.vorio</code></span>
+          <span><strong>Developer:</strong> Sufu lnc.</span>
+        </div>
+      </section>
+
+      <section class="content shell" aria-label="Policy sections">
+        <article class="card" id="storage">
+          <h2>1. On-Device Storage of Your Library</h2>
+          <p>
+            All articles you save, imported Pocket/Instapaper/Omnivore bookmarks, local PDF and EPUB
+            files, highlights, reading streaks, and preferences are stored locally on your Android
+            device. Vorio does not require account registration and never uploads your reading
+            history, saved article text, or highlights to Sufu servers.
+          </p>
+        </article>
+
+        <article class="card" id="network">
+          <h2>2. User-Initiated Network Connections &amp; Offline AI Voices</h2>
+          <p>
+            Vorio only connects to the network when you explicitly trigger a feature:
+          </p>
+          <ul>
+            <li><strong>Web Extraction &amp; RSS Feeds:</strong> Fetching the web URLs or RSS/Atom feeds you add directly from their publishers.</li>
+            <li><strong>Offline AI Neural Voices:</strong> Downloading optional open-source Sherpa-ONNX speech models on demand. Once downloaded, all speech synthesis runs 100% locally on your device.</li>
+            <li><strong>Translation &amp; Optional BYOK:</strong> Built-in translation requests or your own OpenAI-compatible / DeepL API key (stored locally on device) communicate directly with the selected translation endpoint.</li>
+            <li><strong>Optional WebDAV Sync:</strong> If you configure your own WebDAV server (such as Nextcloud, Jianguoyun, or a personal NAS), encrypted HTTPS sync happens directly between your device and your server.</li>
+          </ul>
+        </article>
+
+        <article class="card" id="analytics">
+          <h2>3. Privacy-First Diagnostics, Analytics &amp; Google Play Billing</h2>
+          <p>
+            To improve playback stability and understand aggregate feature usage (such as screen
+            views, voice engine selection, and purchase funnel reliability), Vorio uses Firebase
+            Analytics and Firebase Remote Config with strict privacy hardening: the Android
+            Advertising ID (<code>AD_ID</code>) permission is explicitly removed from the app
+            manifest, ad personalization signals are disabled, and no URLs, article text, highlights,
+            API keys, or personal identifiers are ever logged.
+          </p>
+          <p>
+            One-time Lifetime PRO purchases and restores are processed securely through Google Play
+            Billing. Sufu lnc. does not receive or store your payment card details.
+          </p>
+        </article>
+
+        <article class="card" id="contact">
+          <h2>4. Data Export, Deletion &amp; Contact</h2>
+          <p>
+            You can export your complete library as JSON or export all highlights to Obsidian
+            Markdown at any time inside Settings. Clearing Vorio&rsquo;s app data or uninstalling
+            the app permanently removes all locally stored library data and downloaded voice models.
+          </p>
+          <p>
+            Questions or privacy requests? Contact us anytime at
+            <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a>.
+          </p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
