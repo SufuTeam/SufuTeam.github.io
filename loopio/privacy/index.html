@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="Loopio Privacy Policy: 5-track C++ & Google Oboe beatbox loopstation with 100% on-device audio and video processing, Google Play Billing, and anonymous diagnostics."
+    />
+    <title>Privacy Policy | Loopio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="./" aria-label="Loopio Privacy Policy Home">
+          <span class="brand-mark" aria-hidden="true">LP</span>
+          <span>Loopio</span>
+        </a>
+
+        <nav class="top-nav" aria-label="Page navigation">
+          <a href="#policy">Privacy Policy</a>
+          <a href="#permissions">Permissions</a>
+          <a href="#telemetry">Analytics &amp; Crash Logs</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero shell" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">LOOPIO &middot; PRIVACY POLICY</p>
+          <h1 id="page-title">Loopio<br />Privacy Policy</h1>
+          <p class="hero-summary">
+            Loopio is built as a local-first 5-track beatbox and vocal loopstation powered by native
+            C++ and Google Oboe (AAudio). Your microphone input, loop tracks, A/B scenes, 9:16
+            Social Rec videos, and WAV/stem exports are processed and stored exclusively on your
+            device. We do not require user accounts, display third-party ads, or upload your audio
+            or video recordings to developer servers.
+          </p>
+        </div>
+
+        <dl class="policy-meta">
+          <div>
+            <dt>Effective Date</dt>
+            <dd><time datetime="2026-12-18">December 18, 2026</time></dd>
+          </div>
+          <div>
+            <dt>Developer</dt>
+            <dd>Sufu lnc.</dd>
+          </div>
+          <div>
+            <dt>Core Principle</dt>
+            <dd>On-Device Audio &amp; Video &middot; No Ads &middot; No Accounts</dd>
+          </div>
+        </dl>
+      </section>
+
+      <div class="section-rule shell" aria-hidden="true"></div>
+
+      <div class="policy-layout shell" id="policy">
+        <aside class="contents" aria-label="Table of contents">
+          <p class="contents-label">Contents</p>
+          <ol>
+            <li><a href="#collection">Data We Do Not Collect</a></li>
+            <li><a href="#audio">On-Device Audio, Camera &amp; Exports</a></li>
+            <li><a href="#telemetry">Anonymous Diagnostics &amp; Analytics</a></li>
+            <li><a href="#purchases">One-Time Purchases (Google Play Billing)</a></li>
+            <li><a href="#permissions">Device Permissions</a></li>
+            <li><a href="#deletion">Your Choices &amp; Data Deletion</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ol>
+        </aside>
+
+        <article class="policy-body" aria-label="Privacy Policy Body">
+          <p class="intro">
+            Loopio (<code>com.sufu.loopio</code>, "the App") is developed and maintained by Sufu
+            lnc. This Privacy Policy explains how the App handles audio, video, preferences,
+            purchases, and anonymous stability diagnostics on your Android device.
+          </p>
+
+          <section id="collection" aria-labelledby="collection-title">
+            <p class="section-number" aria-hidden="true">01</p>
+            <h2 id="collection-title">Data We Do Not Collect</h2>
+            <p>
+              Loopio does not require account registration or login. We do not collect, upload,
+              store, or sell your personal identity information, vocal recordings, microphone
+              streams, front-camera footage, loop projects, or exported WAV/MP4 files on developer
+              servers. Loopio contains zero third-party advertising SDKs.
+            </p>
+          </section>
+
+          <section id="audio" aria-labelledby="audio-title">
+            <p class="section-number" aria-hidden="true">02</p>
+            <h2 id="audio-title">On-Device Audio, Camera &amp; Exports</h2>
+            <p>
+              All 5-track recording, overdubbing, real-time Input/Output FX, 2D XY FX processing,
+              and 120-second drift self-testing execute 100% locally in native C++ memory on your
+              device. When you enable optional front-camera PiP in 9:16 Social Rec, camera frames
+              are composited locally into your video export and are never streamed or uploaded.
+              Saved loop sessions and app preferences stay in local private storage and Android
+              Jetpack DataStore.
+            </p>
+          </section>
+
+          <section id="telemetry" aria-labelledby="telemetry-title">
+            <p class="section-number" aria-hidden="true">03</p>
+            <h2 id="telemetry-title">Anonymous Diagnostics &amp; Analytics</h2>
+            <p>
+              To improve audio engine stability across diverse Android hardware and fix native C++
+              crashes quickly, Loopio integrates <strong>Google Firebase Crashlytics (NDK)</strong>
+              and <strong>Google Firebase Analytics</strong>. These services automatically collect
+              encrypted-in-transit pseudonymous technical telemetry limited to:
+            </p>
+            <ul>
+              <li><strong>Crash Logs &amp; Diagnostics:</strong> Native and Kotlin stack traces, device model, OS version, and audio latency metrics to fix crashes.</li>
+              <li><strong>App Interactions:</strong> Aggregated feature usage events (such as track count, FX usage, or screen views) with no audio content or personally identifiable information.</li>
+              <li><strong>Device or App Instance IDs:</strong> Pseudonymous Firebase installation and Android Advertising ID used solely for aggregated analytics (never for ads or third-party data sharing).</li>
+            </ul>
+            <p>
+              This telemetry is encrypted in transit, is used strictly for app functionality and
+              analytics, and is never sold or shared with third-party advertisers.
+            </p>
+          </section>
+
+          <section id="purchases" aria-labelledby="purchases-title">
+            <p class="section-number" aria-hidden="true">04</p>
+            <h2 id="purchases-title">One-Time Purchases (Google Play Billing)</h2>
+            <p>
+              Loopio Pro lifetime purchases (<code>loopio_pro_lifetime_early</code> and
+              <code>loopio_pro_lifetime</code>) are processed securely by Google Play Billing. We
+              never receive or store your payment card details, billing address, or Google account
+              credentials. Purchase signatures are verified locally on your device so Pro access
+              works offline.
+            </p>
+          </section>
+
+          <section id="permissions" aria-labelledby="permissions-title">
+            <p class="section-number" aria-hidden="true">05</p>
+            <h2 id="permissions-title">Device Permissions</h2>
+            <ul>
+              <li><strong>Microphone (<code>RECORD_AUDIO</code> &amp; <code>MODIFY_AUDIO_SETTINGS</code>):</strong> Required to record live vocal and beatbox tracks and route low-latency audio through Google Oboe.</li>
+              <li><strong>Camera (<code>CAMERA</code>):</strong> Optional; requested only when you enable the front-camera PiP overlay during 9:16 Social Rec recording.</li>
+              <li><strong>Network &amp; Play Billing (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>com.android.vending.BILLING</code>):</strong> Used for Google Play Billing purchases/restores, Play In-App Updates/Reviews, and encrypted Firebase Crashlytics/Analytics delivery.</li>
+            </ul>
+          </section>
+
+          <section id="deletion" aria-labelledby="deletion-title">
+            <p class="section-number" aria-hidden="true">06</p>
+            <h2 id="deletion-title">Your Choices &amp; Data Deletion</h2>
+            <p>
+              Because all loop sessions, audio buffers, and preferences live locally on your device,
+              you can delete individual sessions directly inside Loopio or erase all local app data
+              at any time via Android Settings &rarr; Apps &rarr; Loopio &rarr; Storage &rarr; Clear
+              Data, or by uninstalling the App. Exported WAV mixes, stems, and 9:16 videos saved to
+              shared media folders remain under your control in your device gallery and file
+              manager.
+            </p>
+          </section>
+
+          <section id="contact" aria-labelledby="contact-title">
+            <p class="section-number" aria-hidden="true">07</p>
+            <h2 id="contact-title">Contact Us</h2>
+            <p>
+              If you have any questions regarding this Privacy Policy or Loopio's privacy practices,
+              please contact Sufu lnc. at
+              <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a>.
+            </p>
+          </section>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>
