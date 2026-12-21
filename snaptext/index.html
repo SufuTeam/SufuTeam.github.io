@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="SnapText is a private, 100% offline floating Copy Text On Screen and OCR app for Android. Select any text over apps, photos, videos, or camera without Accessibility permission, ads, or cloud uploads."
+    />
+    <meta
+      name="keywords"
+      content="SnapText, copy text on screen Android, offline screen OCR, extract text from screen without accessibility, scroll stitch OCR, copy unselectable text Android, image to text offline, Hindi Chinese Japanese Korean OCR"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SnapText — Copy Text On Screen &amp; Offline OCR for Android" />
+    <meta
+      property="og:description"
+      content="Copy unselectable text from any app, photo, video, or camera 100% offline on Android. Zero Accessibility permission, Scroll-Stitch, smart entity actions, offline TTS, and 5 bundled scripts."
+    />
+    <meta property="og:url" content="https://sufuteam.github.io/snaptext/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>SnapText — Copy Text On Screen &amp; Offline Floating OCR for Android</title>
+    <link rel="canonical" href="https://sufuteam.github.io/snaptext/" />
+    <link rel="stylesheet" href="./privacy/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "SnapText: Copy Text On Screen",
+        "alternateName": "SnapText",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Android 8.0+",
+        "softwareVersion": "1.0.0",
+        "url": "https://sufuteam.github.io/snaptext/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.sufu.snaptext",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.sufu.snaptext",
+        "inLanguage": ["en", "hi", "pt-BR", "id", "es", "zh-Hans", "zh-Hant", "ja", "ko", "de", "fr", "vi", "tr"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        "featureList": [
+          "Floating on-screen OCR to copy unselectable text from any app, comment, image, or video frame",
+          "Zero Accessibility permission required (uses Android MediaProjection so it works cleanly under Android 16 Advanced Protection)",
+          "Multi-region Scroll-Stitch with automatic overlap deduplication for long threads and articles",
+          "Interactive line-by-line text picker and 1-tap smart entity actions (open URL, dial phone, compose email, copy OTP or tracking code)",
+          "Offline Photo Picker OCR and system Camera OCR without broad storage or camera permissions",
+          "Built-in offline Text-to-Speech (TTS) read aloud, auto-copy after OCR, and SAF .txt file export",
+          "5 bundled on-device ML Kit scripts: Latin, Chinese (Simplified & Traditional), Japanese, Korean, and Devanagari (Hindi)",
+          "Local searchable extraction library with pinned notes, entity filters, Home Screen desktop widget, and Quick Settings tile",
+          "Adaptive two-pane workspace for foldable phones and tablets with Crisp White, Warm Paper, and Pure OLED Dark themes",
+          "Zero third-party ads, zero account login, optional one-time lifetime Pro buyout"
+        ],
+        "author": {
+          "@type": "Organization",
+          "name": "Sufu lnc.",
+          "email": "sufuapps@gmail.com",
+          "url": "https://play.google.com/store/apps/dev?id=4667732062999143241"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How can I copy text from any app on Android without Accessibility permission?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SnapText uses Android's standard MediaProjection screen capture and on-device ML Kit OCR instead of AccessibilityService. You simply tap the floating bubble, draw a box around any unselectable text over social apps, images, or videos, and copy individual lines offline."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does SnapText work 100% offline without uploading screenshots to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All 5 OCR scripts (Latin, Chinese, Japanese, Korean, and Devanagari/Hindi), smart entity detection, Scroll-Stitch deduplication, TTS read-aloud, and local history search run entirely on your Android device even in airplane mode."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is Scroll-Stitch in SnapText?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Scroll-Stitch lets you capture consecutive regions across a long comment thread, recipe, or article and automatically removes overlapping duplicate lines to produce one clean paragraph."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can SnapText extract text from photos and camera captures without storage permissions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. SnapText uses Android's privacy-preserving Photo Picker, system Share sheet, and system Camera Intent via FileProvider—requiring zero READ_MEDIA_IMAGES and zero CAMERA permission."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does SnapText have ads or recurring subscriptions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. SnapText contains zero third-party ad SDKs and zero recurring subscriptions. Daily offline captures are free, and unlimited extractions, Scroll-Stitch, and advanced workflows unlock with a single one-time lifetime Google Play purchase."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="./" aria-label="SnapText">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span>SnapText</span>
+        </a>
+
+        <nav class="top-nav" aria-label="Page navigation">
+          <a href="#features">Features</a>
+          <a href="#specs">Technical Specs</a>
+          <a href="#faq">FAQ</a>
+          <a href="./privacy/">Privacy Policy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero shell" aria-labelledby="page-title">
+        <p class="eyebrow">ANDROID &middot; FLOATING OFFLINE SCREEN OCR &middot; ZERO ACCESSIBILITY</p>
+        <h1 id="page-title">Copy Any Text On Screen.<br />100% Offline, Zero Accessibility.</h1>
+        <p class="hero-summary">
+          SnapText lets you copy unselectable text from any Android app, comment thread, image,
+          video frame, or camera photo entirely on your device &mdash; with 4-corner floating
+          selection, multi-screen Scroll-Stitch, 1-tap smart entity actions, offline TTS read aloud,
+          and 5 bundled scripts with zero ads.
+        </p>
+
+        <div class="cta-row">
+          <a
+            class="btn-primary"
+            href="https://play.google.com/store/apps/details?id=com.sufu.snaptext"
+            rel="noopener noreferrer"
+          >
+            Get SnapText on Google Play
+          </a>
+          <a class="btn-secondary" href="./privacy/">Read Privacy Policy</a>
+        </div>
+
+        <div class="meta-strip">
+          <span><strong>Package:</strong> <code>com.sufu.snaptext</code></span>
+          <span><strong>Android:</strong> 8.0+ (API 26&ndash;37)</span>
+          <span><strong>Privacy:</strong> 100% On-Device OCR &middot; Zero Accessibility &middot; Zero Ads</span>
+        </div>
+      </section>
+
+      <section class="content shell" aria-label="Product details">
+        <article class="card" id="features">
+          <h2>Core Capabilities</h2>
+          <ul>
+            <li>
+              <strong>Floating Screen Copy Over Any App:</strong> Draw a precise 4-corner selection
+              frame over social posts, locked pages, product cards, or video captions and extract
+              text in under a second&mdash;without requesting Accessibility permission.
+            </li>
+            <li>
+              <strong>Multi-Screen Scroll-Stitch:</strong> Capture consecutive screens across long
+              articles or comment threads and automatically deduplicate overlapping lines into one
+              clean paragraph.
+            </li>
+            <li>
+              <strong>Line-by-Line Picker &amp; Smart Entity Actions:</strong> Select only the lines
+              you want, or act directly on detected URLs (open browser), phone numbers (dialer),
+              emails (mail composer), and verification/tracking codes (instant copy).
+            </li>
+            <li>
+              <strong>Photo, Share &amp; Camera Offline OCR:</strong> Pick screenshots via Android
+              Photo Picker, share images from any app, or capture documents via system Camera with
+              auto-copy, offline TTS read aloud, and SAF <code>.txt</code> export.
+            </li>
+            <li>
+              <strong>5 Bundled Offline Scripts:</strong> Latin, Simplified &amp; Traditional
+              Chinese, Japanese, Korean, and Devanagari (Hindi) work reliably in airplane mode.
+            </li>
+            <li>
+              <strong>Home Screen Widget &amp; Quick Settings Tile:</strong> Launch Floating Copy,
+              Photo OCR, or Local History in one tap from your launcher or notification shade.
+            </li>
+            <li>
+              <strong>Designed for Phones, Foldables &amp; Tablets:</strong> Defaults to clean Crisp
+              White with Warm Paper and Pure OLED Dark themes, 13 interface languages, and native
+              adaptive two-pane workspaces.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card" id="specs">
+          <h2>Technical Specifications</h2>
+          <table class="spec-table">
+            <tbody>
+              <tr>
+                <th>App Name</th>
+                <td>SnapText: Copy Text On Screen</td>
+              </tr>
+              <tr>
+                <th>Package ID</th>
+                <td><code>com.sufu.snaptext</code></td>
+              </tr>
+              <tr>
+                <th>Developer</th>
+                <td>Sufu lnc. (<code>sufuapps@gmail.com</code>)</td>
+              </tr>
+              <tr>
+                <th>Capture Engine</th>
+                <td>Android MediaProjection + Floating Region Frame (Zero AccessibilityService)</td>
+              </tr>
+              <tr>
+                <th>Offline OCR Scripts</th>
+                <td>Auto-detect + 5 bundled on-device ML Kit models (Latin, Chinese, Japanese, Korean, Devanagari / Hindi)</td>
+              </tr>
+              <tr>
+                <th>Actions &amp; Export</th>
+                <td>Auto-Copy to clipboard, Offline TTS Read Aloud, 1-Tap URL/Phone/Email/Code actions, SAF <code>.txt</code> export</td>
+              </tr>
+              <tr>
+                <th>Supported UI Languages</th>
+                <td>13 languages (EN, HI, PT-BR, ID, ES, zh-CN, zh-TW, JA, KO, DE, FR, VI, TR)</td>
+              </tr>
+              <tr>
+                <th>Monetization</th>
+                <td>Free daily offline captures; optional one-time lifetime Pro unlock (no ads, no subscriptions)</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="card" id="faq">
+          <h2>Frequently Asked Questions</h2>
+
+          <h3>Why does SnapText avoid AccessibilityService?</h3>
+          <p>
+            Many screen copy tools rely on Accessibility permissions that can inspect passwords,
+            trigger security warnings, or be blocked under Android 16 Advanced Protection. SnapText
+            uses user-initiated MediaProjection frames only when you tap to capture.
+          </p>
+
+          <h3>Does SnapText upload my screen captures or photos to the cloud?</h3>
+          <p>
+            Never. All OCR models, Scroll-Stitch deduplication, entity parsing, TTS playback, and
+            your searchable history database run 100% locally on your Android device.
+          </p>
+
+          <h3>Which languages and scripts work offline?</h3>
+          <p>
+            SnapText includes 5 on-device scripts&mdash;Latin (English, Portuguese, Indonesian,
+            Spanish, German, French, Vietnamese, Turkish, etc.), Chinese (Simplified &amp;
+            Traditional), Japanese, Korean, and Devanagari (Hindi)&mdash;working seamlessly without
+            internet access.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <p>
+          &copy; 2026 Sufu lnc. &middot;
+          <a href="./privacy/">Privacy Policy</a> &middot;
+          <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

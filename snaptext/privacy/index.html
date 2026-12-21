@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="Privacy Policy for SnapText: Copy Text On Screen (com.sufu.snaptext) by Sufu lnc. 100% on-device OCR with zero cloud uploads, zero Accessibility permission, and zero ad SDKs."
+    />
+    <title>Privacy Policy — SnapText (com.sufu.snaptext)</title>
+    <link rel="canonical" href="https://sufuteam.github.io/snaptext/privacy/" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="../" aria-label="SnapText">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span>SnapText</span>
+        </a>
+
+        <nav class="top-nav" aria-label="Page navigation">
+          <a href="../">Product Home</a>
+          <a href="#ocr">On-Device OCR</a>
+          <a href="#permissions">Permissions</a>
+          <a href="#analytics">Analytics &amp; Billing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero shell" aria-labelledby="page-title">
+        <p class="eyebrow">PRIVACY POLICY &middot; SNAPTEXT FOR ANDROID</p>
+        <h1 id="page-title">Privacy Policy</h1>
+        <p class="hero-summary">
+          SnapText is a private, on-device floating screen OCR and text copy tool for Android. All
+          screen captures, photo scans, camera captures, Scroll-Stitch merges, smart entity
+          extractions, offline TTS playback, and your extraction history run strictly on your device
+          &mdash; with no account required, no cloud uploads of your screenshots or text, no
+          Accessibility permission, and no third-party advertising SDKs.
+        </p>
+
+        <div class="meta-strip">
+          <span><strong>Effective Date:</strong> December 21, 2026</span>
+          <span><strong>Package:</strong> <code>com.sufu.snaptext</code></span>
+          <span><strong>Developer:</strong> Sufu lnc.</span>
+        </div>
+      </section>
+
+      <section class="content shell" aria-label="Policy sections">
+        <article class="card" id="ocr">
+          <h2>1. 100% On-Device OCR &amp; Local History</h2>
+          <p>
+            Every screen region capture, photo, camera image, extracted text snippet, detected link
+            or code, pinned record, and app preference in SnapText is processed and stored
+            exclusively inside your Android device&rsquo;s private app sandbox. SnapText bundles
+            on-device ML Kit text recognition models for 5 scripts (Latin, Chinese, Japanese,
+            Korean, and Devanagari/Hindi) and never transmits your screenshots, photos, clipboard
+            contents, or recognized text to Sufu lnc. servers or any external OCR API.
+          </p>
+        </article>
+
+        <article class="card" id="permissions">
+          <h2>2. Minimal Permissions &amp; Zero Accessibility</h2>
+          <ul>
+            <li>
+              <strong>User-Initiated Screen Capture (<code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>
+              &amp; <code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely when you explicitly
+              start Floating Copy and grant Android&rsquo;s system MediaProjection prompt. Captured
+              frames are cropped in memory for on-device OCR and immediately discarded; SnapText
+              does not record video or run background screen surveillance, and never requests
+              <code>AccessibilityService</code>.
+            </li>
+            <li>
+              <strong>Android Photo Picker, Share Sheet &amp; SAF Export:</strong> When extracting
+              from photos or exporting <code>.txt</code> files, SnapText uses Android&rsquo;s scoped
+              Photo Picker and Storage Access Framework (SAF) and never requests
+              <code>READ_MEDIA_IMAGES</code> or <code>MANAGE_EXTERNAL_STORAGE</code>.
+            </li>
+            <li>
+              <strong>System Camera via Temporary <code>FileProvider</code>:</strong> Camera OCR
+              delegates capture to your system camera app via a temporary cache URI and does not
+              request persistent <code>CAMERA</code> permission.
+            </li>
+            <li>
+              <strong>No Advertising ID &amp; No Ad SDKs:</strong> SnapText contains zero ad SDKs,
+              explicitly removes <code>AD_ID</code> and <code>ACCESS_ADSERVICES_*</code> permissions
+              from its merged manifest, disables advertising ID / SSAID collection, and sets all
+              advertising storage and personalization consent flags to denied.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card" id="analytics">
+          <h2>3. Privacy-First Diagnostics, Play Core &amp; Play Billing</h2>
+          <ul>
+            <li>
+              <strong>Aggregated Analytics &amp; Crash Diagnostics (Firebase Analytics &amp;
+              Firebase Crashlytics):</strong> To diagnose crashes and improve feature reliability,
+              SnapText collects pseudonymous app-instance interaction events (such as OCR source
+              type, script selection, latency bucket, theme/language preference, and crash stack
+              traces) over encrypted HTTPS with advertising IDs disabled and ad consent denied.
+              Screenshots, camera photos, recognized text, and clipboard data are
+              <strong>never</strong> included in analytics or crash reports.
+            </li>
+            <li>
+              <strong>Google Play Core (In-App Updates &amp; In-App Review):</strong> Used to check
+              for official Google Play updates and display optional in-app rating prompts.
+            </li>
+            <li>
+              <strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> Used
+              solely to display localized pricing and verify optional one-time lifetime Pro
+              purchases or purchase restorations through Google Play. Payment information is handled
+              exclusively by Google Play.
+            </li>
+            <li>
+              <strong>Optional App Catalog (<code>INTERNET</code>,
+              <code>ACCESS_NETWORK_STATE</code>):</strong> When browsing the &ldquo;Our Apps&rdquo;
+              section in Settings, SnapText may fetch a static read-only catalog JSON from GitHub
+              Pages/Raw.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card" id="retention">
+          <h2>4. Data Control &amp; Deletion</h2>
+          <p>
+            Because your OCR history and settings remain strictly on your device, you have full
+            control at all times: you can delete individual records inside History, clear all app
+            data in Android Settings, or uninstall SnapText to permanently erase all local data.
+          </p>
+        </article>
+
+        <article class="card" id="children">
+          <h2>5. Children&rsquo;s Privacy</h2>
+          <p>
+            SnapText is a general-audience productivity utility not directed to children under 13
+            (or the minimum age in your jurisdiction), and we do not knowingly collect personal
+            information from children.
+          </p>
+        </article>
+
+        <article class="card" id="contact">
+          <h2>6. Contact Us</h2>
+          <p>
+            If you have questions about this Privacy Policy or data handling in SnapText, contact
+            Sufu lnc. at <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a>.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <p>
+          &copy; 2026 Sufu lnc. &middot;
+          <a href="../">SnapText Home</a> &middot;
+          <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
