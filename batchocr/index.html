@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="BatchOCR is a 100% offline OCR scanner and image-to-text app for Android. Batch scan 50+ photos or local PDFs, fix broken lines, and export real Searchable PDFs with zero ads or cloud uploads."
+    />
+    <meta
+      name="keywords"
+      content="BatchOCR, offline OCR Android, image to text offline, batch OCR scanner, searchable PDF Android, extract text from PDF offline, book page OCR, Chinese Japanese Korean Hindi OCR"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="BatchOCR — 100% Offline Image to Text &amp; Searchable PDF for Android" />
+    <meta
+      property="og:description"
+      content="Private on-device OCR scanner for Android. Batch scan 50+ photos &amp; PDFs, auto-fix broken lines, and export real Searchable PDF, Markdown &amp; TXT without internet or ads."
+    />
+    <meta property="og:url" content="https://sufuteam.github.io/batchocr/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>BatchOCR — 100% Offline Image to Text &amp; Searchable PDF Scanner for Android</title>
+    <link rel="canonical" href="https://sufuteam.github.io/batchocr/" />
+    <link rel="stylesheet" href="./privacy/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "BatchOCR: Image to Text & PDF",
+        "alternateName": "BatchOCR",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Android 8.0+",
+        "softwareVersion": "0.1.0",
+        "url": "https://sufuteam.github.io/batchocr/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.sufu.batchocr",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.sufu.batchocr",
+        "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja", "ko", "es", "pt-BR", "de", "fr", "hi", "id", "vi", "tr"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        "featureList": [
+          "100% offline on-device OCR image to text with zero cloud uploads",
+          "Multi-page batch OCR queue supporting 50+ photos and local PDF page splitting",
+          "Real Searchable PDF export with invisible selectable text layer aligned over scan images",
+          "Clean Text PDF, Markdown (.md), and UTF-8 Plain Text (.txt) export",
+          "Automatic paragraph reflow to fix hard line breaks in photographed book pages",
+          "5 bundled offline scripts: Latin, Chinese, Japanese, Korean, and Devanagari (Hindi)",
+          "One-tap extraction for email addresses, URLs, and phone numbers",
+          "Local document folder archive with instant full-text search and keyword highlighting",
+          "Adaptive two-pane layout for foldable phones and Android tablets",
+          "Zero third-party ads, zero login required, optional one-time lifetime Pro buyout"
+        ],
+        "author": {
+          "@type": "Organization",
+          "name": "Sufu lnc.",
+          "email": "sufuapps@gmail.com",
+          "url": "https://play.google.com/store/apps/dev?id=4667732062999143241"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does BatchOCR work 100% offline without uploading photos to the cloud?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. BatchOCR bundles 5 on-device ML Kit text recognition models directly inside the Android app. All image-to-text scanning, multi-page batch processing, local PDF splitting, searchable PDF creation, and archive search run locally in airplane mode with zero cloud uploads."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can BatchOCR create real Searchable PDFs on Android offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Unlike basic scan apps that save flat image-only PDFs, BatchOCR embeds a real invisible, selectable, and searchable text layer aligned directly over each scanned page image—completely offline."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many photos or PDF pages can BatchOCR scan in a single batch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BatchOCR's multi-page batch queue lets you import 50+ photos or local multi-page PDF documents at once, reorder or rotate individual pages, monitor live progress, and merge everything into one clean document or Searchable PDF."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which languages and scripts does BatchOCR recognize offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BatchOCR includes 5 offline OCR scripts out of the box: Latin (English, Spanish, Portuguese, German, French, Indonesian, Vietnamese, Turkish, and more), Chinese (Simplified and Traditional), Japanese, Korean, and Devanagari (Hindi), with automatic script detection or manual script selection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does BatchOCR require a subscription, account login, or show ads?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. BatchOCR requires zero login, contains zero third-party advertising SDKs, offers unlimited single-image offline OCR for free, and uses an optional one-time lifetime purchase via Google Play Billing instead of recurring subscriptions."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="./" aria-label="BatchOCR">
+          <span class="brand-mark" aria-hidden="true">B</span>
+          <span>BatchOCR</span>
+        </a>
+
+        <nav class="top-nav" aria-label="Page navigation">
+          <a href="#features">Features</a>
+          <a href="#specs">Technical Specs</a>
+          <a href="#faq">FAQ</a>
+          <a href="./privacy/">Privacy Policy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero shell" aria-labelledby="page-title">
+        <p class="eyebrow">ANDROID &middot; 100% OFFLINE OCR &amp; SEARCHABLE PDF</p>
+        <h1 id="page-title">Image to Text &amp; Searchable PDF.<br />100% Offline on Android.</h1>
+        <p class="hero-summary">
+          BatchOCR turns photos, screenshots, book pages, receipts, whiteboards, and local
+          multi-page PDFs into clean, searchable text entirely on your Android device &mdash; with
+          50+ page batch scanning, smart paragraph reflow, 5 bundled scripts, zero ads, and zero
+          cloud uploads.
+        </p>
+
+        <div class="cta-row">
+          <a
+            class="btn-primary"
+            href="https://play.google.com/store/apps/details?id=com.sufu.batchocr"
+            rel="noopener noreferrer"
+          >
+            Get BatchOCR on Google Play
+          </a>
+          <a class="btn-secondary" href="./privacy/">Read Privacy Policy</a>
+        </div>
+
+        <div class="meta-strip">
+          <span><strong>Package:</strong> <code>com.sufu.batchocr</code></span>
+          <span><strong>Android:</strong> 8.0+ (API 26&ndash;36)</span>
+          <span><strong>Privacy:</strong> 100% On-Device &middot; Zero Ads &middot; No Login</span>
+        </div>
+      </section>
+
+      <section class="content shell" aria-label="Product details">
+        <article class="card" id="features">
+          <h2>Core Capabilities</h2>
+          <ul>
+            <li>
+              <strong>100% Offline Image to Text (OCR):</strong> Scan from your gallery, camera, or
+              Android Share menu in airplane mode with zero server uploads.
+            </li>
+            <li>
+              <strong>50+ Page Batch Queue &amp; Local PDF Splitting:</strong> Queue dozens of book
+              pages or import local multi-page PDFs, reorder or rotate pages, track per-page
+              progress, and merge into one clean document.
+            </li>
+            <li>
+              <strong>Real Searchable PDF Export:</strong> Embeds an aligned invisible selectable
+              text layer directly over scanned images, alongside Clean Text PDF, Markdown
+              (<code>.md</code>), and UTF-8 Plain Text (<code>.txt</code>).
+            </li>
+            <li>
+              <strong>Smart Paragraph Reflow:</strong> Automatically merges broken hard line wraps
+              from photographed book pages into smooth, readable paragraphs.
+            </li>
+            <li>
+              <strong>One-Tap Entity Copy:</strong> Instantly detects email addresses, URLs, and
+              phone numbers in scanned documents.
+            </li>
+            <li>
+              <strong>Local Archive &amp; Full-Text Search:</strong> Organize documents into local
+              folders, pin key receipts or notes, and search every page with live keyword
+              highlights.
+            </li>
+            <li>
+              <strong>Foldable &amp; Tablet Two-Pane Studio:</strong> Native adaptive split-pane
+              editing and search layouts, plus Crisp White, Warm Paper, and Pure OLED Dark themes.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card" id="specs">
+          <h2>Technical Specifications</h2>
+          <table class="spec-table">
+            <tbody>
+              <tr>
+                <th>App Name</th>
+                <td>BatchOCR: Image to Text &amp; PDF</td>
+              </tr>
+              <tr>
+                <th>Package ID</th>
+                <td><code>com.sufu.batchocr</code></td>
+              </tr>
+              <tr>
+                <th>Developer</th>
+                <td>Sufu lnc. (<code>sufuapps@gmail.com</code>)</td>
+              </tr>
+              <tr>
+                <th>Offline OCR Scripts</th>
+                <td>Latin, Chinese (Simplified &amp; Traditional), Japanese, Korean, Devanagari (Hindi)</td>
+              </tr>
+              <tr>
+                <th>Export Formats</th>
+                <td>Searchable PDF (text layer + image), Clean Text PDF, Markdown (<code>.md</code>), Plain Text (<code>.txt</code>)</td>
+              </tr>
+              <tr>
+                <th>Supported UI Languages</th>
+                <td>13 languages (EN, zh-CN, zh-TW, JA, KO, ES, PT-BR, DE, FR, HI, ID, VI, TR)</td>
+              </tr>
+              <tr>
+                <th>Monetization</th>
+                <td>Free unlimited single-image offline OCR; optional one-time lifetime Pro unlock (no subscriptions, no ads)</td>
+              </tr>
+              <tr>
+                <th>Privacy Architecture</th>
+                <td>100% local processing; zero ad SDKs; zero account login; Photo Picker &amp; SAF scoped access only</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="card" id="faq">
+          <h2>Frequently Asked Questions</h2>
+
+          <h3>Does BatchOCR upload my photos or PDFs to the cloud?</h3>
+          <p>
+            No. Every OCR scan, batch merge, local PDF page split, searchable PDF export, and
+            full-text archive search runs 100% locally on your Android device.
+          </p>
+
+          <h3>What makes BatchOCR&rsquo;s Searchable PDF different from image-only PDFs?</h3>
+          <p>
+            Basic camera scanners save flat photos inside a PDF that cannot be highlighted or
+            searched. BatchOCR aligns a real selectable text layer directly over each scanned page
+            so any PDF viewer can search and copy words accurately.
+          </p>
+
+          <h3>Does BatchOCR require an account or recurring subscription?</h3>
+          <p>
+            No. You can start scanning immediately with zero sign-in and zero fullscreen ads.
+            Advanced batch queues, local PDF extraction, and Searchable PDF export unlock via a
+            single one-time lifetime Google Play purchase.
+          </p>
+
+          <h3>Which scripts and languages work offline?</h3>
+          <p>
+            All 5 bundled ML Kit scripts&mdash;Latin, Chinese, Japanese, Korean, and Devanagari
+            (Hindi)&mdash;are included on-device and work without internet access.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <p>
+          &copy; 2026 Sufu lnc. &middot;
+          <a href="./privacy/">Privacy Policy</a> &middot;
+          <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
