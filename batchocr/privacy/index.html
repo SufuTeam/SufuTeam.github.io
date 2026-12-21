@@ -58,8 +58,9 @@
             Every photo, screenshot, camera scan, PDF page, extracted text document, folder, pin,
             and app preference you create in BatchOCR is processed and stored exclusively inside
             your Android device&rsquo;s private app storage. BatchOCR uses bundled on-device ML Kit
-            text recognition models (Latin, Chinese, Japanese, Korean, and Devanagari) and never
-            uploads your images, PDFs, or recognized text to Sufu lnc. servers or any cloud OCR API.
+            text recognition models supporting 18+ languages across 5 scripts (Latin, Chinese
+            Simplified &amp; Traditional, Japanese, Korean, and Devanagari) and never uploads your
+            images, PDFs, or recognized text to Sufu lnc. servers or any cloud OCR API.
           </p>
         </article>
 
@@ -80,9 +81,11 @@
               access.
             </li>
             <li>
-              <strong>No Advertising ID &amp; No Tracking:</strong> BatchOCR does not include any
-              third-party advertising SDKs, analytics trackers, or the
-              <code>AD_ID</code> permission.
+              <strong>No Advertising ID &amp; No Ad Tracking:</strong> BatchOCR contains zero
+              third-party advertising SDKs, strips the <code>AD_ID</code> and
+              <code>ACCESS_ADSERVICES_*</code> permissions from the app manifest, disables
+              advertising ID / SSAID collection, and explicitly denies all ad-personalization and
+              ad-storage consent signals.
             </li>
           </ul>
         </article>
@@ -90,6 +93,21 @@
         <article class="card" id="network">
           <h2>3. Network Access, Google Play Billing &amp; Optional Catalog</h2>
           <ul>
+            <li>
+              <strong>Privacy-First Analytics &amp; Crash Diagnostics (Firebase Analytics &amp;
+              Firebase Crashlytics):</strong> To improve app stability and understand aggregated
+              feature usage (such as scan counts, export formats, theme/language settings, and
+              crash stack traces), BatchOCR uses Google Analytics for Firebase and Firebase
+              Crashlytics with advertising IDs disabled and all advertising consent signals denied.
+              Only pseudonymous app instance identifiers, aggregated interaction events, and crash
+              diagnostics are transmitted over encrypted HTTPS connections. Your photos, PDFs,
+              filenames, and extracted OCR text are <strong>never</strong> collected or uploaded.
+            </li>
+            <li>
+              <strong>Google Play Core (In-App Updates &amp; In-App Review):</strong> Used to
+              deliver official Google Play app updates and optional in-app rating prompts without
+              leaving the app.
+            </li>
             <li>
               <strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> Used
               solely to display localized pricing and verify optional one-time lifetime Pro
