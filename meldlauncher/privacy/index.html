@@ -44,7 +44,7 @@
         </p>
 
         <div class="meta-strip">
-          <span><strong>Effective Date:</strong> December 22, 2026</span>
+          <span><strong>Effective Date:</strong> December 23, 2026</span>
           <span><strong>Package:</strong> <code>com.sufu.meldlauncher</code></span>
           <span><strong>Developer:</strong> Sufu lnc.</span>
         </div>
@@ -102,36 +102,75 @@
         </article>
 
         <article class="card" id="services">
-          <h2>3. Anonymous Diagnostics, Billing &amp; Zero Ads</h2>
+          <h2>3. Anonymous Analytics, Crash Diagnostics, Billing &amp; Zero Ads</h2>
+          <p>
+            To keep Meld Launcher fast, stable, and ad-free, we use Google Firebase and Google Play
+            services only for anonymous diagnostics, product analytics, and in-app purchase
+            fulfillment. All telemetry and billing traffic is encrypted in transit over HTTPS/TLS,
+            and data is never sold or shared with third parties for advertising.
+          </p>
           <ul>
             <li>
               <strong>Zero Ads &amp; No Advertising ID:</strong> Meld Launcher displays no ads and
               explicitly removes Android Advertising ID (<code>AD_ID</code>) and AdServices
-              attribution permissions at build time.
+              attribution permissions at build time, with both Advertising ID and SSAID collection
+              disabled in the app manifest.
             </li>
             <li>
-              <strong>Firebase Crashlytics &amp; Anonymous Analytics:</strong> Used solely to detect
-              crashes, ANRs, and coarse feature health (such as theme selection or layout mode
-              counts) so we can improve stability and performance. Advertising ID and SSAID
-              collection are disabled in our app manifest. No personal content, search text, or
-              installed app lists are sent.
+              <strong>Firebase Analytics &amp; Firebase Crashlytics (Google):</strong> Collects only
+              anonymous, non-personal product telemetry and stability diagnostics &mdash;
+              specifically:
+              (1) <em>App interactions</em> (screen views, theme/layout/style selection, widget or
+              folder actions, paywall/purchase flow outcomes, and in-app review or update prompts),
+              (2) <em>Crash logs &amp; diagnostics</em> (crash stack traces, ANRs, non-fatal error
+              reports, and app integrity check status), and
+              (3) <em>Device or other IDs</em> (an anonymous, app-scoped Firebase Installation ID /
+              App Instance ID used solely to aggregate counts and deduplicate crash reports).
+              No personal identifiers, installed app lists, folder contents, search queries, or
+              notification text are ever transmitted. See
+              <a
+                href="https://firebase.google.com/support/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Firebase Privacy &amp; Security</a
+              >
+              and
+              <a
+                href="https://policies.google.com/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Google&rsquo;s Privacy Policy</a
+              >.
             </li>
             <li>
               <strong>Google Play Billing &amp; Play Core:</strong> One-time Meld PRO purchases,
-              purchase restoration, in-app reviews, and in-app updates are processed directly by
-              Google Play under Google&rsquo;s Privacy Policy. Sufu lnc. never sees or stores your
-              payment card details.
+              purchase history / entitlement restoration, in-app reviews, and in-app updates are
+              processed directly by Google Play under
+              <a
+                href="https://policies.google.com/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Google&rsquo;s Privacy Policy</a
+              >. Sufu lnc. receives only anonymous purchase verification status and never sees or
+              stores your payment card details.
             </li>
           </ul>
         </article>
 
         <article class="card" id="backup">
-          <h2>4. Local Backups, Data Control &amp; Deletion</h2>
+          <h2>4. Local Backups, Data Retention &amp; Deletion</h2>
           <p>
             Layout backups are exported and restored locally via Android&rsquo;s system Storage
             Access Framework file picker to the folder you choose. You can delete all local Meld
             Launcher data at any time by clearing the app&rsquo;s storage in Android Settings or
             uninstalling the app.
+          </p>
+          <p>
+            Because Meld Launcher does not create user accounts or collect personal identity data,
+            anonymous Firebase analytics and crash diagnostic records cannot be linked to an
+            individual account for manual deletion. They are retained only under Google
+            Firebase&rsquo;s standard retention schedule and expire automatically; uninstalling Meld
+            Launcher resets the app-scoped anonymous instance ID.
           </p>
         </article>
 
