@@ -45,7 +45,7 @@
         </p>
 
         <div class="meta-strip">
-          <span><strong>Effective Date:</strong> December 16, 2026</span>
+          <span><strong>Effective Date:</strong> December 25, 2026</span>
           <span><strong>Package:</strong> <code>com.sufu.jotbay</code></span>
           <span><strong>Developer:</strong> Sufu lnc.</span>
         </div>
@@ -102,13 +102,19 @@
           <h2>3. Diagnostics, Analytics &amp; Google Play Billing</h2>
           <ul>
             <li>
-              <strong>Firebase Crashlytics &amp; Firebase Analytics (Google):</strong> Jotbay uses
-              Firebase Crashlytics and Firebase Analytics solely to detect crashes, measure app
-              stability, and understand aggregate feature usage (such as screen views and settings
-              toggles). These SDKs may collect anonymous crash logs, diagnostics, app interaction
-              events, and an anonymous app-instance identifier encrypted in transit. They never
-              receive your note text, voice recordings, photos, or personal files, and Jotbay does
-              not use advertising IDs or third-party ad networks.
+              <strong>Firebase Crashlytics &amp; Firebase Analytics / GA4 (Google):</strong> Jotbay
+              uses Firebase Crashlytics and Google Analytics for Firebase (GA4) solely to detect
+              crashes, measure app stability, and understand anonymous, aggregate feature usage
+              (such as screen views and settings toggles) over encrypted HTTPS/TLS. These SDKs may
+              collect anonymous crash logs, diagnostics, app interaction events, and an anonymous
+              app-instance identifier. They never receive your note text, voice recordings, photos,
+              or personal files. Jotbay contains zero ad SDKs, explicitly removes
+              <code>AD_ID</code> and <code>ACCESS_ADSERVICES_*</code> permissions from its merged
+              manifest, disables advertising ID and SSAID collection, and denies all ad storage, ad
+              user data, and ad personalization consent signals. Learn more in
+              <a href="https://policies.google.com/privacy" rel="noopener noreferrer"
+                >Google&rsquo;s Privacy Policy</a
+              >.
             </li>
             <li>
               <strong>Google Play Billing:</strong> Optional one-time Jotbay Pro lifetime unlocks
@@ -135,8 +141,17 @@
           </p>
         </article>
 
+        <article class="card" id="children">
+          <h2>5. Children&rsquo;s Privacy</h2>
+          <p>
+            Jotbay is a general-audience stationery and productivity utility not directed to
+            children under 13 (or the minimum age in your jurisdiction), and we do not knowingly
+            collect personal information from children.
+          </p>
+        </article>
+
         <article class="card" id="contact">
-          <h2>5. Contact Us</h2>
+          <h2>6. Contact Us</h2>
           <p>
             If you have any questions about this Privacy Policy or Jotbay, contact us at:
             <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a>

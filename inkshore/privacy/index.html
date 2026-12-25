@@ -9,6 +9,7 @@
       content="Inkshore Privacy Policy: 100% on-device batch photo watermarking, custom logo &amp; signature stamps, EXIF copyright authoring, and ZIP template backup. Your photos never leave your device."
     />
     <title>Privacy Policy | Inkshore</title>
+    <link rel="canonical" href="https://sufuteam.github.io/inkshore/privacy/" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
@@ -42,7 +43,7 @@
         </p>
 
         <div class="meta-strip">
-          <span><strong>Effective Date:</strong> December 19, 2026</span>
+          <span><strong>Effective Date:</strong> December 25, 2026</span>
           <span><strong>Package:</strong> <code>com.sufu.inkshore</code></span>
           <span><strong>Developer:</strong> Sufu lnc.</span>
         </div>
@@ -75,27 +76,44 @@
         </article>
 
         <article class="card" id="analytics">
-          <h2>3. Privacy-First Diagnostics, Analytics &amp; Google Play Billing</h2>
+          <h2>3. Privacy-First Diagnostics, Analytics (GA4) &amp; Google Play Billing</h2>
           <p>
-            To improve rendering stability and understand aggregate feature usage (such as export
-            format usage, crash diagnostics, and purchase flow reliability), Inkshore uses Firebase
-            Analytics and Firebase Crashlytics with strict privacy hardening: the Android
-            Advertising ID (<code>AD_ID</code>) and AdServices permissions are explicitly removed
-            from the app manifest, ad personalization signals are disabled, and no photo contents,
-            filenames, watermark text, signatures, or personal identifiers are ever logged.
+            To improve rendering stability and understand anonymous, aggregate feature usage (such
+            as export format usage, crash diagnostics, and purchase flow reliability), Inkshore
+            uses Google Analytics for Firebase (GA4) and Firebase Crashlytics over encrypted
+            HTTPS/TLS with strict privacy hardening: the Android Advertising ID
+            (<code>AD_ID</code>) and <code>ACCESS_ADSERVICES_*</code> permissions are explicitly
+            removed from the app manifest, advertising ID and SSAID collection are disabled, all ad
+            storage, ad user data, and ad personalization consent signals are denied, and no photo
+            contents, filenames, watermark text, signatures, or personal identifiers are ever
+            logged. Learn more in
+            <a href="https://policies.google.com/privacy" rel="noopener noreferrer"
+              >Google&rsquo;s Privacy Policy</a
+            >.
           </p>
           <p>
-            One-time Lifetime Pro purchases and purchase restorations are processed securely through
-            Google Play Billing. Sufu lnc. never receives or stores your payment card information.
+            One-time Lifetime Pro purchases, purchase restorations, in-app reviews, and optional
+            app update prompts are processed securely through Google Play. Sufu lnc. never receives
+            or stores your payment card information.
+          </p>
+        </article>
+
+        <article class="card" id="children">
+          <h2>4. Children&rsquo;s Privacy</h2>
+          <p>
+            Inkshore is a general-audience photography utility not directed to children under 13
+            (or the minimum age in your jurisdiction), and we do not knowingly collect personal
+            information from children.
           </p>
         </article>
 
         <article class="card" id="contact">
-          <h2>4. Data Export, Deletion &amp; Contact</h2>
+          <h2>5. Data Export, Deletion &amp; Contact</h2>
           <p>
             You can export your complete watermark library as a local ZIP backup at any time.
             Clearing Inkshore&rsquo;s app data or uninstalling the app permanently removes all
-            saved templates, logos, and preferences stored inside the app sandbox.
+            saved templates, logos, and preferences stored inside the app sandbox and resets the
+            anonymous app-instance identifier.
           </p>
           <p>
             Questions or privacy requests? Contact us anytime at
