@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy Policy | Kadrio</title>
-<meta name="description" content="Kadrio Privacy Policy: on-device AI composition & pose guide camera for Android. Photos, videos, and vision detection stay 100% on your device.">
+<meta name="description" content="Kadrio Privacy Policy: on-device AI composition &amp; pose guide camera for iOS (iPhone, iPhone Duo, iPad) and Android. Photos, videos, and vision detection stay 100% on your device.">
 <style>
 :root{color-scheme:light dark;--ink:#0c0e0d;--muted:#525852;--accent:#5e7c24;--bg:#f8faf6;--card:#ffffff;--rule:#e3e8df}
 @media(prefers-color-scheme:dark){:root{--ink:#fbfcf9;--muted:#a9ada6;--accent:#d3eb94;--bg:#0c0e0d;--card:#161816;--rule:#282c28}}
@@ -19,46 +19,73 @@ ul{padding-left:1.3rem}
 small{color:var(--muted);font-size:.9rem}
 a{color:var(--accent);text-underline-offset:.18rem}
 .card{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.25rem;margin:1.2rem 0}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}
+th,td{text-align:left;padding:.6rem .75rem;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.04em}
 </style>
 </head>
 <body>
 <header>
   <p class="eyebrow">Kadrio &middot; Sufu Apps</p>
   <h1>Privacy Policy</h1>
-  <small>Kadrio for Android (com.sufu.lumaframe) &middot; Effective December 14, 2026</small>
+  <small>Kadrio for iOS (iPhone, iPhone Duo, iPad) &amp; Android (<code>com.sufu.lumaframe</code>) &middot; Effective December 25, 2026</small>
 </header>
 <main>
   <div class="card">
-    <p><strong>Summary:</strong> Kadrio runs camera preview, AI composition analysis, pose alignment, filters, and editing <strong>100% on your device</strong>. We never upload your photos, videos, reference images, or facial/body landmarks to any server, and Kadrio contains zero third-party ads.</p>
+    <p><strong>Summary:</strong> Kadrio runs camera preview, AI composition analysis, pose alignment, film filters, and photo/video editing <strong>100% on your device</strong>. We never upload your photos, videos, reference overlays, or facial/body landmarks to any server. Kadrio contains zero third-party ads and never tracks you across apps or websites.</p>
   </div>
 
-  <h2>1. Camera, Microphone, and On-Device Vision</h2>
-  <p>Kadrio uses your device camera solely for live viewfinder framing, photography, and video capture. Microphone access is used only when you record video with audio enabled. On-device machine learning models (Google MediaPipe BlazeFace, EfficientDet, and Pose Landmarker) process camera frames locally in memory to suggest framing directions and align guides. No facial identity recognition is performed, and frame analysis data is discarded immediately after display.</p>
-  <p>Device orientation sensors (gravity/accelerometer) are read transiently to draw the spirit level and orient saved photos and videos properly. Sensor data is never stored or transmitted.</p>
+  <h2>1. Camera, Microphone, Motion Sensors, and On-Device Vision</h2>
+  <p>Kadrio uses your device camera solely for live viewfinder framing, photography, and video capture. Microphone access is used only when you record video with audio enabled (silent recording works without microphone permission).</p>
+  <p>Real-time framing and pose analysis runs strictly locally in device memory using <strong>Apple Vision</strong> on iOS/iPadOS and <strong>Google MediaPipe</strong> (BlazeFace, EfficientDet, Pose Landmarker) on Android. Kadrio never identifies individuals, never builds biometric templates, and discards frame analysis data immediately after updating the viewfinder overlay.</p>
+  <p>Device motion sensors (CoreMotion on iOS; gravity/accelerometer on Android) are read transiently to draw the dual-mode spirit level and orient photos and videos properly. Sensor readings are never stored or transmitted.</p>
 
   <h2>2. Local Media Storage and Export</h2>
-  <p>Captured photos, videos, and saved reference overlays are stored privately inside Kadrio's app sandbox on your device. If you enable gallery export or manually save/share a copy, Kadrio writes media to your device gallery (<code>Pictures/Kadrio</code> and <code>Movies/Kadrio</code>) or hands it to the app you select via the Android Share Sheet. Imported reference photos are read solely from files you explicitly select.</p>
-
-  <h2>3. Purchases (Google Play Billing)</h2>
-  <p>Kadrio offers an optional one-time in-app purchase (Kadrio Pro) processed entirely by Google Play. We do not collect or receive your payment card or billing credentials. Kadrio checks purchase product identifiers and tokens through Google Play Billing and caches unlock status locally so Pro features work offline.</p>
-
-  <h2>4. Anonymous Aggregate Analytics</h2>
-  <p>Kadrio uses Firebase Analytics (Google Analytics for Firebase) to measure aggregate app stability, screen usage, feature adoption, and purchase funnel performance so we can improve framing guides and localization. We explicitly remove the Android Advertising ID (<code>AD_ID</code>) permission and disable ad personalization signals.</p>
+  <p>Captured photos, videos, and saved reference overlays are stored privately inside Kadrio's app sandbox on your device (with iOS Data Protection enabled). When you choose to save or export media:</p>
   <ul>
-    <li><strong>Collected strictly in aggregate:</strong> anonymous Firebase app instance identifier, app interaction events (such as guide/pose/filter selection counts and screen views), basic device/OS/app version diagnostics, and approximate country/language metrics.</li>
-    <li><strong>Never collected:</strong> photos, videos, reference images, file paths, camera frames, names, email addresses, or advertising IDs.</li>
+    <li><strong>iOS &amp; iPadOS:</strong> Kadrio requests add-only Photo Library permission (<code>NSPhotoLibraryAddUsageDescription</code>) solely to save exported copies to your Apple Photos library, and uses the system <code>PhotosPicker</code> (which requires no full-library permission) for importing reference photos or editing existing media.</li>
+    <li><strong>Android:</strong> Exported copies are saved to <code>Pictures/Kadrio</code> and <code>Movies/Kadrio</code> or handed to the destination you pick via the Android Share Sheet.</li>
   </ul>
-  <p>Analytics data is encrypted in transit and is not sold or shared with third-party advertisers. Learn more in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+  <p>Exported JPEG and HEIF photos strip embedded GPS location metadata by default.</p>
+
+  <h2>3. In-App Purchases (Apple App Store &amp; Google Play)</h2>
+  <p>Kadrio offers an optional one-time lifetime purchase (Kadrio Pro, Family Sharing supported on Apple platforms) processed entirely by Apple App Store (StoreKit 2) on iOS/iPadOS or Google Play Billing on Android. We never receive your payment card, Apple Account, or billing credentials. Kadrio verifies entitlement transactions locally through platform APIs and caches unlock status on-device so Pro features work fully offline.</p>
+
+  <h2>4. Anonymous Aggregate Analytics (Firebase Analytics / GA4)</h2>
+  <p>Kadrio uses Firebase Analytics (Google Analytics 4) in Sufu Apps to measure anonymous, aggregate app stability, screen usage, framing feature adoption, and purchase funnel reliability so we can improve guides and localization.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Category</th>
+        <th>Details</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Collected in aggregate</strong></td>
+        <td>Anonymous Firebase app instance identifier, privacy-safe interaction events (such as guide, pose, preset, or filter selection counts, screen views, and checkout funnel states), basic device/OS/app version diagnostics, and coarse country/language statistics.</td>
+      </tr>
+      <tr>
+        <td><strong>Strictly never collected</strong></td>
+        <td>Photos, videos, reference overlays, file names or paths, live camera frames, facial/body landmarks, names, email addresses, IDFA, IDFV, or Android Advertising ID (<code>AD_ID</code>).</td>
+      </tr>
+      <tr>
+        <td><strong>Tracking &amp; Ads</strong></td>
+        <td>Disabled at the SDK and manifest level (<code>NSPrivacyTracking = false</code>, ad personalization, ad user data, ad storage, and IDFV/AD_ID collection explicitly turned off). Data is never linked to your identity, never sold, and never used for cross-app tracking.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Analytics telemetry is encrypted in transit via TLS. Learn more in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 
   <h2>5. Data Retention, Control, and Deletion</h2>
-  <p>You can delete individual works, saved reference templates, or clear all local app data at any time through Kadrio or Android App Settings. Uninstalling Kadrio removes all app-private data. Files you explicitly exported to your system gallery remain under your control in your device Photos app.</p>
-  <p>If you email us for support, we use your email address and message solely to respond and troubleshoot. To request deletion of prior support emails, contact <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a>.</p>
+  <p>You can delete individual photos, videos, saved reference templates, or clear all local app data at any time inside Kadrio or through your device settings. Uninstalling Kadrio permanently removes all app-private files and resets the anonymous app instance identifier. Media you explicitly exported to Apple Photos or your Android Gallery remains under your direct control.</p>
+  <p>If you email us for support, we use your email address and message solely to reply and resolve your issue. To request deletion of prior support emails, contact <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a>.</p>
 
   <h2>6. Children's Privacy</h2>
-  <p>Kadrio is a general photography utility not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+  <p>Kadrio is a general photography utility not directed at children under 13 (or the applicable minimum age in your jurisdiction), and we do not knowingly collect personal information from children.</p>
 
   <h2>7. Contact &amp; Updates</h2>
-  <p>For privacy questions or requests, email <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a>. Updates to this policy will be posted on this page with an updated effective date.</p>
+  <p>Developer: Sufu Apps (Xiaojun Chen). For privacy questions, support, or data deletion requests, email <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a> or visit <a href="https://kadrio.sufuapp.com/">kadrio.sufuapp.com</a>. Updates to this policy will be posted on this page with an updated effective date.</p>
 </main>
 </body>
 </html>
