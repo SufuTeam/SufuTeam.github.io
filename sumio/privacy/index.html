@@ -42,7 +42,7 @@
         </p>
 
         <div class="meta-strip">
-          <span><strong>Effective Date:</strong> December 7, 2026</span>
+          <span><strong>Effective Date:</strong> December 25, 2026</span>
           <span><strong>Package:</strong> <code>com.sufu.sumio</code></span>
           <span><strong>Developer:</strong> Sufu lnc.</span>
         </div>
@@ -70,16 +70,31 @@
               is included in these requests.
             </li>
             <li>
+              <strong>Privacy-First Aggregated Analytics (Firebase Analytics / GA4):</strong> Sumio
+              uses Google Analytics for Firebase solely to understand anonymous, aggregated app
+              usage, screen views, basic feature adoption, app stability, and coarse device/OS/app
+              version diagnostics over encrypted HTTPS/TLS. Your calculation notes, budgets,
+              folders, hashtags, numbers, custom rates, and exported receipt cards are
+              <strong>never</strong> collected or included in analytics events. Sumio contains zero
+              ad SDKs, explicitly removes <code>AD_ID</code> and
+              <code>ACCESS_ADSERVICES_*</code> permissions from its merged manifest, disables
+              advertising ID and SSAID collection, and denies all ad storage, ad user data, and ad
+              personalization consent signals. Learn more in
+              <a href="https://policies.google.com/privacy" rel="noopener noreferrer"
+                >Google&rsquo;s Privacy Policy</a
+              >.
+            </li>
+            <li>
               <strong>Firebase Remote Config (Google):</strong> Sumio uses Firebase Remote Config
               solely to fetch non-personal app configuration values (such as promotional launch
-              availability and seasonal theme windows). Firebase Installations uses an anonymous
-              app-instance identifier solely for configuration delivery; Sumio does not integrate
-              advertising IDs or cross-app ad tracking.
+              availability and seasonal theme windows) using an anonymous Firebase app-instance
+              identifier.
             </li>
             <li>
               <strong>Google Play Billing &amp; In-App Review:</strong> Optional one-time Sumio Pro
-              unlocks and purchase restorations are processed directly by Google Play Store. Sumio
-              never receives or stores your payment card details.
+              unlocks, purchase restorations, and optional in-app rating prompts are processed
+              directly by Google Play Store. Sumio never receives or stores your payment card
+              details.
             </li>
             <li>
               <strong>Export &amp; Sharing (User-Initiated):</strong> When you explicitly choose to
@@ -95,12 +110,22 @@
             You can export or import all of your local notes and preferences as a JSON file at any
             time through Android&rsquo;s system file picker (Storage Access Framework). Because
             Sumio does not store your notes on remote servers, clearing app storage or uninstalling
-            Sumio immediately and permanently deletes all local notes and settings.
+            Sumio immediately and permanently deletes all local notes and settings and resets the
+            anonymous app-instance identifier.
+          </p>
+        </article>
+
+        <article class="card" id="children">
+          <h2>4. Children&rsquo;s Privacy</h2>
+          <p>
+            Sumio is a general-audience productivity utility not directed to children under 13 (or
+            the minimum age in your jurisdiction), and we do not knowingly collect personal
+            information from children.
           </p>
         </article>
 
         <article class="card" id="contact">
-          <h2>4. Contact Us</h2>
+          <h2>5. Contact Us</h2>
           <p>
             If you have any questions about this Privacy Policy or Sumio, contact us at:
             <a href="mailto:sufuapps@gmail.com">sufuapps@gmail.com</a>
@@ -111,7 +136,7 @@
 
     <footer class="site-footer">
       <div class="shell">
-        &copy; 2026 Sufu lnc. &middot; Sumio: Smart Note Calculator (<code>com.sufu.sumio</code>)
+        &copy; 2026 Sufu lnc. &middot; Sumio: Notepad Calculator (<code>com.sufu.sumio</code>)
       </div>
     </footer>
   </body>
